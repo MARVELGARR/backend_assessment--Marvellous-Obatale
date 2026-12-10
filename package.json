@@ -1,0 +1,14 @@
+{
+  "name": "backend-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "prelatest-status": "npm run build",
+    "latest-status": "node --env-file=.env latest-status.js",
+    "start": "npm run latest-status"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
